@@ -11,3 +11,5 @@ Peripheral ID: Is the field TYPE in peripherals.cfg
 |6                     |Servo          | Not started                    |Servo motor                              |
 |7                     |PIFaceRelay    | In progress                    |PiFace relay                             |
 
+|Peripheral ID *_(Input)_*|Peripheral Name|RPI Python Implementation status|Description|
+|----------------------|---------------|--------------------------------|-----------|
