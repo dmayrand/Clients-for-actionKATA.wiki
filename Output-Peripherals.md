@@ -1,4 +1,4 @@
-|Peripheral ID *_(Output)_*|Peripheral Name|RPI Python Implementation status|Description|
+|Peripheral ID |Peripheral Name|RPI Python Implementation status|Description|
 |----------------------|---------------|--------------------------------|-----------|
 |1                     |Relay          | Completed                      |Standard relay connected directly to GPIO|
 |2                     |Speaker        | Not started                    |Functionality pending                    |
