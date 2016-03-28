@@ -1,3 +1,5 @@
+An input peripheral receive triggers or stream that is sent to the RPI
+
 |Peripheral ID *_(Input)_*|Peripheral Name|RPI Python Implementation status|Description|
 |-------------------------|---------------|--------------------------------|-----------|
 |200                      |RFI            |Not started                     |Pending|
