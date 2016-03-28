@@ -1,7 +1,7 @@
 
 Peripheral ID: Is the field TYPE in peripherals.cfg
 
-|Output peripherals|               | ||
+|Output peripherals|            
 |------------------|---------------|--------------------------------|-----------|
 |Peripheral ID     |Peripheral Name|RPI Python Implementation status|Description|
 |------------------|---------------|--------------------------------|-----------|
