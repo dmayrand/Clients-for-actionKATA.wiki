@@ -12,6 +12,6 @@ An input peripheral receive triggers or stream that is sent to the RPI
 |207                      |Positioning/Location|Not started                |Pending|
 |208                      |Ambient/Light   |Not started|retrieve light intensity in lumen|
 |209                      |Microphone      |Not started                  |Capture sound|
-|210                      |Infrared camera  |Not started                      |{ending|
+|210                      |Infrared camera  |Not started                      |Pending|
 |211                      |Motion sensor   |Not started                     |Pending|
 |212                      |Geiger counter   |Not started                    |Pending
