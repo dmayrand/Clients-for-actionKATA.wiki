@@ -2,7 +2,7 @@ An output peripheral receive instruction from the RPI to do an action.
 
 |Peripheral ID |Peripheral Name|RPI Python Implementation status|Description|
 |----------------------|---------------|--------------------------------|-----------|
-|1                     |Relay          | Completed                      |Standard relay connected directly to GPIO|
+|1                     |SaintSmart Relay| Completed                     |SaintSmart relay connected to GPIO|
 |2                     |Speaker        | Not started                    |Functionality pending                    |
 |3                     |Buzzer         | Not started                    |Functionality pending                    |
 |4                     |Camera Control | Not started                    |Functionality pending                    |
