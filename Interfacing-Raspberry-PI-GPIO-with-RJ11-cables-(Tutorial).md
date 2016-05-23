@@ -7,7 +7,7 @@ What you need:
 ![RJ11Wire](https://drive.google.com/uc?export=download&id=0B3bgtgHDEf5gSUszQzRuUWhkaUU)
  
 - 3 Female Connectors for RPI GPIO. Preferably with matching RJ11 colors.
-![GPIOconnectors3](https://drive.google.com/open?id=0B3bgtgHDEf5gU3FKSjZGc1FNZ28)
+![GPIOconnectors3](https://drive.google.com/uc?export=download&id=0B3bgtgHDEf5gU3FKSjZGc1FNZ28)
 
 - A Female to Female RJ11 connector (Minimum of 4 wires)
 ![FemaleFemaleRJ11](https://drive.google.com/open?id=0B3bgtgHDEf5gc3NaRXVkeWI3Sjg)
