@@ -10,8 +10,8 @@ What you need:
 ![GPIOconnectors3](https://drive.google.com/uc?export=download&id=0B3bgtgHDEf5gU3FKSjZGc1FNZ28)
 
 - A Female to Female RJ11 connector (Minimum of 4 wires)
-![FemaleFemaleRJ11](https://drive.google.com/uc?export=download&id=0B3bgtgHDEf5gbTZOMEU2RjZyek0)
-![FemaleFemaleRJ11](https://drive.google.com/uc?export=download&id=0B3bgtgHDEf5gU0gyVUJReGdiWDQ)
+![FemaleFemaleRJ11](https://drive.google.com/uc?export=download&id=0B3bgtgHDEf5gbTZOMEU2RjZyek0 = width=100)
+![FemaleFemaleRJ11](https://drive.google.com/uc?export=download&id=0B3bgtgHDEf5gU0gyVUJReGdiWDQ = width=100)
 
 - A 4.7K resistor
 
