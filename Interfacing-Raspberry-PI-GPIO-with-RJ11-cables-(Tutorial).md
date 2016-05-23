@@ -12,6 +12,7 @@ What you need:
 - A Female to Female RJ11 connector (Minimum of 4 wires)
 ![FemaleFemaleRJ11](https://drive.google.com/uc?export=download&id=0B3bgtgHDEf5gbTZOMEU2RjZyek0 = width=100)
 ![FemaleFemaleRJ11](https://drive.google.com/uc?export=download&id=0B3bgtgHDEf5gU0gyVUJReGdiWDQ = width=100)
+<img src="https://drive.google.com/uc?export=download&id=0B3bgtgHDEf5gbTZOMEU2RjZyek0" width="200px" height="200px" />
 
 - A 4.7K resistor
 
