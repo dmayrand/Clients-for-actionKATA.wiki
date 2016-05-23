@@ -6,7 +6,7 @@ An input peripheral receive triggers or stream that is sent to the RPI
 |201                      |VideoCamera    |Not started                     |Pending|
 |202                      |Button/Switch  |Not started                     |Button/Switch (On/Off) connected to RPI GPIO|
 |203                      |Hydrometer     |Not started                     |Pending|
-|204                      |Thermometer    |Pending                         |Digital thermometer connected to GPIO|
+|204                      |Thermometer    |Completed DS18B2                |Digital thermometer connected to GPIO|
 |205                      |PIThermometer  |Completed                       |Report PI cpu temp to server|
 |206                      |Accelerometer  |Not started                     |Pending|
 |207                      |Positioning/Location|Not started                |Pending|
