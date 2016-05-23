@@ -18,9 +18,9 @@ Step by Step Instructions
 1. Cut the RJ11 cable to your required length.
 2. Strip the RJ11 wires and discard the Black One.<br>
 <img src="https://drive.google.com/uc?export=download&id=0B3bgtgHDEf5gcUhmQzI0OEF6Q0E" width="200px"  />
-3. Strip the Red, Yellow and Green wires of the RJ11 and the Female GPIO wires.
-4. Connect the Wires and the 4.7K. Resistor as showed <br>
+<br>3. Strip the Red, Yellow and Green wires of the RJ11 and the Female GPIO wires.
+<br>4. Connect the Wires and the 4.7K. Resistor as showed <br>
 <img src="https://drive.google.com/uc?export=download&id=0B3bgtgHDEf5gbUlOdWhxVEdEdEk" width="200px"  />
-5. Solder and Isolate the wires with preferably heat shrink. (You can use electrical tape but heatshrink does a better job). <br>
+<br>5. Solder and Isolate the wires with preferably heat shrink. (You can use electrical tape but heatshrink does a better job). <br>
 <img src="https://drive.google.com/uc?export=download&id=0B3bgtgHDEf5gUUk1T2EweHRSZ2s" width="200px"  />
 
