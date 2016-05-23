@@ -23,4 +23,8 @@ Step by Step Instructions
 <img src="https://drive.google.com/uc?export=download&id=0B3bgtgHDEf5gbUlOdWhxVEdEdEk" width="200px"  />
 <br>5. Solder and Isolate the wires with preferably heat shrink. (You can use electrical tape but heatshrink does a better job). <br>
 <img src="https://drive.google.com/uc?export=download&id=0B3bgtgHDEf5gUUk1T2EweHRSZ2s" width="200px"  />
+<br>Finally connect the Female wire to the Raspberry PI. 
+Red to 3.3+
+Green to ground
+Yellow to GPIO4
 
