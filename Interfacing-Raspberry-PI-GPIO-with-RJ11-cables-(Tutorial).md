@@ -4,10 +4,10 @@ In this tutorial we will create a digital 3 way wires cable to work with the Dig
 
 What you need:
 - RJ11 Cable (Minimum 4 Wires)
-![RJ11Wire](https://drive.google.com/file/d/0B3bgtgHDEf5gWkItT1FMOUx4RWc/view?usp=sharing)
+![RJ11Wire](https://drive.google.com/open?id=0B3bgtgHDEf5gSUszQzRuUWhkaUU)
  
 - 3 Female Connectors for RPI GPIO. Preferably with matching RJ11 colors.
-![GPIOconnectors3](https://drive.google.com/file/d/0B3bgtgHDEf5gSkZpTnQ5bUxMMXc/view?usp=sharing)
+![GPIOconnectors3](https://drive.google.com/open?id=0B3bgtgHDEf5gU3FKSjZGc1FNZ28)
 
 - A Female to Female RJ11 connector (Minimum of 4 wires)
 ![FemaleFemaleRJ11](https://drive.google.com/open?id=0B3bgtgHDEf5gc3NaRXVkeWI3Sjg)
