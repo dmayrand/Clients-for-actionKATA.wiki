@@ -13,3 +13,6 @@ Add the following line at the end of the file<br>
 **dtoverlay=w1-gpio,gpiopin=4**<br>
 Then reboot the device:<br>
 **sudo reboot**<br>
+
+
+RJ11 wires connected to Thermometer
