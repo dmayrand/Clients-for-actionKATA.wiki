@@ -14,4 +14,5 @@ An input peripheral receive triggers or stream that is sent to the RPI
 |209                      |Microphone      |Not started                  |Capture sound|
 |210                      |Infrared camera  |Not started                      |Pending|
 |211                      |Motion sensor   |Not started                     |Pending|
-|212                      |Geiger counter   |Not started                    |Pending
+|212                      |Geiger counter   |Not started                    |Pending|
+|213                      |Barcode reader  | Not started                    |Pending
