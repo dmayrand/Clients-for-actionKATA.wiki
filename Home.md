@@ -9,4 +9,4 @@
 1. Add support to read digital Hydrometer
 
 ###Android
-  There are plans to create an Android client. First thing it will do is simulate the default RaspberryPI configuration. 
+  There are plans to create an Android client.
